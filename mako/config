@@ -1,0 +1,17 @@
+# Font & Layout
+font=SF Pro Display 12
+margin=20
+padding=12
+border-size=2
+border-radius=10
+
+# Colors
+background-color=#0A0A0A
+text-color=#FFFFFF
+border-color=#E60012
+
+# Settings
+default-timeout=5000
+ignore-timeout=1
+layer=overlay
+max-icon-size=64
